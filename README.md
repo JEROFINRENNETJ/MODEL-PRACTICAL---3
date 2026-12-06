@@ -1,6 +1,6 @@
 # MODEL-PRACTICAL-3
-## DATE:30-11-2026
-## REF.NO:26009013
+## DATE:29-11-2026
+## REF.NO:26014806
 ## AIM
 
 To sketch the given drawing with dimensions using fusion 360 tool.
@@ -41,13 +41,16 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## SKETCHS
 
-<img width="757" height="517" alt="model 3" src="https://github.com/user-attachments/assets/332470cc-6add-44cf-bf24-d72560d3a766" />
+
+<img width="1400" height="847" alt="114b5c06-c5f7-440c-996a-7bb314588114" src="https://github.com/user-attachments/assets/018f017d-ee55-44c5-a485-7a639ec52dfa" />
+
+
 
 
 
 ## OUTPUT
+<img width="1482" height="1062" alt="952fcd4c-bc58-4f28-868a-43bb0fde8e41" src="https://github.com/user-attachments/assets/4933c8e7-572a-40bc-b59b-b4811d8d2b0d" />
 
-<img width="1265" height="907" alt="test drawing 3" src="https://github.com/user-attachments/assets/9e5c3463-1568-4c1b-8d1b-60f8d0f34b97" />
 
 
 
